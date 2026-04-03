@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planner Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Planner Generator</h1>
+    <section class="controls">
+      <div class="form-row">
+        <input id="title" placeholder="Task title" />
+        <input id="minutes" type="number" min="1" placeholder="Minutes" />
+        <select id="difficulty">
+          <option value="5">5 (Hard)</option>
+          <option value="4">4</option>
+          <option value="3">3</option>
+          <option value="2">2</option>
+          <option value="1">1 (Easy)</option>
+        </select>
+        <input id="time" placeholder="Optional time (HH:MM)" />
+        <input id="category" placeholder="Category (e.g. school)" />
+        <button id="addBtn">Add Task</button>
+      </div>
+      <div class="settings">
+        <label>Day start: <input id="startTime" value="09:00" /></label>
+        <label>Day end: <input id="endTime" value="17:00" /></label>
+        <button id="generateBtn">Generate Plan</button>
+        <button id="clearBtn">Clear All</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Tasks</h2>
+      <ul id="taskList" class="task-list"></ul>
+    </section>
+
+    <section>
+      <h2>Schedule</h2>
+      <div id="schedule" class="schedule"></div>
+    </section>
+
+    <footer>
+      <small>Data saved in browser localStorage; private to this machine.</small>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
